@@ -63,6 +63,7 @@ h2.bad{color:var(--red)} h2.good{color:var(--green)}
   background:var(--orange);color:#1a0d00;font-weight:900;font-size:17px;letter-spacing:.03em;box-shadow:0 4px 0 var(--orange-dark);margin:5px}
 .btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--orange-dark)}
 .btn.ghost{background:#2a2f39;color:var(--ink);box-shadow:0 4px 0 #15181d}
+a.btn{text-decoration:none;box-sizing:border-box}
 .stages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 6px}
 .stbtn{min-height:84px;border-radius:12px;border:2px solid var(--line);background:#252a33;color:var(--ink);padding:6px;font-weight:700;font-size:12px;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
@@ -664,6 +665,7 @@ function titleScreen(){
       const b = save.best[i], locked = i + 1 > save.unlocked;
       return `<button class="stbtn" data-act="play" data-i="${i}" ${locked ? 'disabled' : ''}><b>${locked ? '🔒' : i + 1}</b>${st.name}<span class="st">${b ? '★'.repeat(b.stars) + '☆'.repeat(3 - b.stars) : '☆☆☆'}</span></button>`;
     }).join('')}</div>
+    <a class="btn ghost" href="../prison-escape/">🔑&nbsp; Play Jailbreak Dash</a>
     <div class="how">
       <b>Change lanes:</b> swipe left or right (or tap the left or right side). Arrow keys or A / D.<br>
       <b>Jump</b> over mop buckets: swipe up or tap the middle. Up arrow or Space.<br>
