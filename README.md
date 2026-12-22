@@ -23,15 +23,7 @@ It works offline once it has been opened. High scores are saved on each device.
 - **Run:** Shift, or hold the RUN button (fast, but noisy and tiring)
 - Each level gives up to 3 stars: escape, never get spotted, collect all contraband
 - **Customize:** put your own face on the runner and record your own sound effects from the title screen. To build a face or sounds into the game for everyone, see `prison-escape/custom/README.md`.
-
-## Hallway Getaway (prison hallway runner)
-
-`hallway-getaway/index.html` is a separate game: a 3D-style runner where you chase the escaping prisoner down a long prison hallway. He keeps looking back over his shoulder (showing the face from `prison-escape/custom/face.png`) at the guards behind him.
-
-- **Controls:** swipe left/right to change lanes, up to jump over mop buckets, down to slide under striped barriers. Tapping the left, middle or right of the screen also works. On a computer: arrow keys (or A/D, W/Space, S).
-- **Guards:** every bump lets the guards catch up (the GUARDS bar). They drop back slowly while you run clean, and a red keycard pushes them back. If they catch you, you're busted.
-- **Stages:** Cell Block Hall, Laundry Corridor and The Main Gate, each longer and faster, ending at a green EXIT door. Up to 3 stars per stage: escape, no bumps, and grab at least 80% of the coins.
-- **Sounds:** "Right on buddy" plays when you escape and "I appreciate you" when you grab a keycard, both taken from `prison-escape/custom/`.
+- **Bonus game, Hallway Getaway** (`prison-escape/hallway/index.html`, opened from the Jailbreak Dash title screen or after escaping a level): a 3D-style runner seen from high up behind the prisoner as he sprints down a prison hallway, looking back over his shoulder at the guards. Swipe left/right to change lanes, up to jump mop buckets, down to slide under striped barriers (taps and arrow keys work too). Bumps let the guards catch up and a red keycard pushes them back. Three stages (Cell Block Hall, Laundry Corridor, The Main Gate) with up to 3 stars each. It uses the same face and voice clips as Jailbreak Dash, including anything set in Customize. The old `hallway-getaway/` address forwards here.
 
 ## Flips (drum games)
 
