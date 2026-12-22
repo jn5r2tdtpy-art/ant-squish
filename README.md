@@ -24,6 +24,15 @@ It works offline once it has been opened. High scores are saved on each device.
 - Each level gives up to 3 stars: escape, never get spotted, collect all contraband
 - **Customize:** put your own face on the runner and record your own sound effects from the title screen. To build a face or sounds into the game for everyone, see `prison-escape/custom/README.md`.
 
+## Hallway Getaway (prison hallway runner)
+
+`hallway-getaway/index.html` is a separate game: a 3D-style runner where you chase the escaping prisoner down a long prison hallway. He keeps looking back over his shoulder (showing the face from `prison-escape/custom/face.png`) at the guards behind him.
+
+- **Controls:** swipe left/right to change lanes, up to jump over mop buckets, down to slide under striped barriers. Tapping the left, middle or right of the screen also works. On a computer: arrow keys (or A/D, W/Space, S).
+- **Guards:** every bump lets the guards catch up (the GUARDS bar). They drop back slowly while you run clean, and a red keycard pushes them back. If they catch you, you're busted.
+- **Stages:** Cell Block Hall, Laundry Corridor and The Main Gate, each longer and faster, ending at a green EXIT door. Up to 3 stars per stage: escape, no bumps, and grab at least 80% of the coins.
+- **Sounds:** "Right on buddy" plays when you escape and "I appreciate you" when you grab a keycard, both taken from `prison-escape/custom/`.
+
 ## Flips (drum games)
 
 `flips/index.html` is a set of drum games (with its own home-screen icon and `manifest.webmanifest`, so it can be added to a phone's home screen as "Flips") for a drummer named Flips. Everything, including the drum sounds and backing band, is synthesized in the browser, so it is one file with no assets. The menu lists:

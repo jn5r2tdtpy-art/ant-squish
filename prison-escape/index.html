@@ -74,6 +74,7 @@ h2.bad{color:var(--red)} h2.good{color:#3ddc84}
   background:var(--orange);color:#1a0d00;font-weight:900;font-size:17px;letter-spacing:.03em;box-shadow:0 4px 0 var(--orange-dark);margin:5px}
 .btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--orange-dark)}
 .btn.ghost{background:#2a2f39;color:var(--ink);box-shadow:0 4px 0 #15181d}
+a.btn{text-decoration:none;box-sizing:border-box}
 .levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px;margin:14px 0 6px}
 .lvbtn{min-height:76px;border-radius:12px;border:2px solid var(--line);background:#252a33;color:var(--ink);padding:6px;font-weight:700;font-size:12px;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
@@ -1218,6 +1219,7 @@ function titleScreen(){
     }).join('')}</div>
     <div class="sub" style="margin:0">Stars: ${totalStars} / ${LEVELS.length * 3}</div>
     <button class="btn ghost" data-act="custom" style="margin-top:10px">${custom.face ? `<img src="${custom.faceURL}" alt="" style="width:28px;height:28px;border-radius:50%;margin-right:8px;border:2px solid var(--orange)">` : '🎭&nbsp; '}Customize: face &amp; sounds</button>
+    <a class="btn ghost" href="../hallway-getaway/">🏃&nbsp; Play Hallway Getaway</a>
     <div class="how">
       <b>Move:</b> WASD / arrow keys, or drag anywhere on the screen.<br>
       <b>Run:</b> hold Shift or the RUN button. Fast, but loud and tiring.<br>
